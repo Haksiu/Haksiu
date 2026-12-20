@@ -1,24 +1,47 @@
-### Hi I'm Adrian, Junior Web Developer 👋
 
+# Hey, I'm Adrian (Haksiu) 👋
 
-### Connect with me:
-Discord - haksiuu
-<br />
+**Web & Software Developer | Indie Game Developer**
 
-### Languages and Tools:
+I'm a developer from Poland with 3+ years of
+professional experience in web and software development.
 
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="IntelliJ" width="26px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/IntelliJ_IDEA_Icon.svg/1200px-IntelliJ_IDEA_Icon.svg.png"/>
-<img align="left" alt="NodeJS" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<img align="left" alt="Java" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png" />
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="ReactJS" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
+I enjoy building websites, applications, Discord bots
+and experimenting with game mechanics.
 
+## About me
 
-<br /><br /><br />
+- 💻 Professional Web & Software Developer
+- 🎮 Indie Game Developer
+- 🤖 Discord Bot Developer
+- 🎥 Content Creator & Streamer
+- 🧪 Always experimenting with new project ideas
+
+## Technologies & Tools
+
+### Web & Software Development
+
+![Web Development](https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,php,wordpress,flutter,dart)
+
+### Game Development
+
+![Game Development](https://skillicons.dev/icons?i=unity,cs,godot)
+
+### Development Tools
+
+![Tools](https://skillicons.dev/icons?i=vscode,visualstudio,idea,git,github)
+
+## Connect with me
+
+[![Discord](https://img.shields.io/badge/Discord-haksiuu-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/)
+
 <details>
-<summary> Github Stats </summary>
-<img alt="Haksiu GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Haksiu&show_icons=true&hide_border=true" />
+<summary>GitHub Statistics</summary>
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Haksiu&show_icons=true&hide_border=true&theme=transparent)
+
 </details>
+
+---
+
+*Always building something new.*
